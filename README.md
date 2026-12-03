@@ -1,8 +1,8 @@
-# Portfólio Pessoal — Julia Batagin
+# Portfólio Pessoal — Julia Batagin 🍟
 
 ## 1. Apresentação do projeto
 
-Este projeto consiste no desenvolvimento de um portfólio pessoal, elaborado como atividade do Projeto Integrador Final do curso de Desenvolvimento de Sistemas.
+Este projeto consiste no desenvolvimento de um portfólio pessoal, elaborado como atividade Final do modulo HTML/CSS.
 
 O objetivo é desenvolver uma página web que reúna informações sobre minha trajetória como estudante, meus conhecimentos na área de tecnologia, minhas habilidades, interesses pessoais e projetos realizados durante o curso.
 
@@ -14,10 +14,9 @@ O portfólio também foi pensado para funcionar como uma apresentação profissi
 
 Os principais objetivos do projeto são:
 
-- Desenvolver uma página web utilizando HTML5 e CSS3.
+- Desenvolver uma página web utilizando HTML5 e CSS.
 - Aplicar diferentes propriedades e técnicas de estilização.
 - Organizar informações pessoais e profissionais em seções.
-- Apresentar projetos desenvolvidos durante a formação.
 - Implementar recursos de navegação entre as seções.
 - Criar um layout responsivo para diferentes dispositivos.
 - Aplicar configurações específicas para impressão.
@@ -39,9 +38,9 @@ Entre os recursos utilizados estão:
 - Links externos para GitHub e LinkedIn.
 - Links de contato utilizando o protocolo `mailto`.
 
-### CSS3
+### CSS
 
-O CSS3 foi utilizado para definir a aparência e a organização dos elementos da página.
+O CSS foi utilizado para definir a aparência e a organização dos elementos da página.
 
 Com ele foram trabalhados:
 
@@ -127,7 +126,7 @@ Entre os projetos apresentados estão:
 
 **EntreCapítulos**
 
-Projeto de uma biblioteca digital virtual desenvolvido utilizando HTML, CSS, PHP e PostgreSQL. A proposta é permitir a organização e a consulta de livros, além de trabalhar funcionalidades de cadastro, login e gerenciamento de informações.
+Projeto de uma biblioteca digital virtual desenvolvido utilizando HTML, CSS, PHP e PostgreSQL. A proposta é permitir a organização e a consulta de livros, além de trabalhar funcionalidades de cadastro, login e gerenciamento de informações. Foi nosso projeto integrador.
 
 Repositório: [Projeto EntreCapítulos](https://github.com/Julia-Batagin/projeto_integrador)
 
@@ -145,7 +144,7 @@ Também possui um botão para impressão da página, utilizando a função `wind
 
 ## 6. Recursos e propriedades de CSS aplicados
 
-Durante o desenvolvimento foram utilizados recursos de CSS3 para atender aos requisitos técnicos da atividade.
+Durante o desenvolvimento foram utilizados recursos de CSS para atender aos requisitos técnicos da atividade.
 
 ### Seletores
 
@@ -232,7 +231,7 @@ Para visualizar o portfólio localmente:
 3. Confira se os arquivos e as pastas estão organizados corretamente.
 4. Abra o arquivo `index.html` no navegador.
 
-O projeto utiliza HTML e CSS, portanto não necessita de instalação de dependências para sua visualização.
+O projeto utiliza HTML e CSS, portanto não necessita de instalação de dependências para sua visualização.   
 
 ## 9. Repositórios e contato
 
@@ -250,7 +249,7 @@ Ao longo do projeto, foram trabalhados conceitos relacionados à estruturação 
 
 Além de cumprir os requisitos técnicos propostos na atividade, o portfólio representa uma forma de reunir os projetos desenvolvidos durante minha formação e acompanhar minha evolução na área de Desenvolvimento de Sistemas.
 
----
+
 
 **Desenvolvido por Julia Batagin**
 
