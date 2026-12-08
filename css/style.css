@@ -250,7 +250,6 @@ nav a:hover {
     font-size: 0.85rem;
 }
 
-/* HABILIDADES */
 .faixa-habilidades {
     padding: 50px 6%;
     background: #f1f6fa;
@@ -324,7 +323,7 @@ nav a:hover {
     font-size: 0.88rem;
 }
 
-/* PROJETOS */
+
 .vitrine-projetos {
     max-width: 1080px;
     margin: auto;
@@ -714,7 +713,7 @@ footer {
 }
 
 
-/* PLANOS PARA O FUTURO */
+
 .planos-futuros {
     max-width: 1080px;
     margin: auto;
