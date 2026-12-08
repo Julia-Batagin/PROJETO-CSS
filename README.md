@@ -256,7 +256,69 @@ Para visualizar o portfólio localmente:
 
 O projeto utiliza HTML e CSS, portanto não necessita de instalação de dependências para sua visualização.   
 
-## 9. Repositórios e contato
+## 9. Como fazer o deploy no Netlify
+
+Para publicar o portfólio gratuitamente utilizando o Netlify, siga os passos abaixo:
+
+### 9.1. Criar uma conta
+
+Acesse o site Netlify.
+
+Clique em Sign up para criar uma conta ou em Log in caso já possua uma.
+
+Escolha a opção de cadastro ou login utilizando sua conta do GitHub.
+
+### 9.2. Conectar o repositório
+
+Após entrar na plataforma, acesse a opção de adicionar um novo projeto.
+
+Escolha Import an existing project.
+
+Selecione GitHub como provedor.
+
+Autorize a conexão entre o GitHub e o Netlify, caso seja solicitado.
+
+Procure e selecione o repositório do portfólio.
+
+### 9.3. Configurar a publicação
+
+Na tela de configuração do projeto, utilize as seguintes informações:
+
+Branch to deploy: main
+
+Base directory: deixe vazio.
+
+Build command: deixe vazio.
+
+Publish directory: .
+
+Como o projeto foi desenvolvido utilizando HTML e CSS, não é necessário executar um comando de compilação.
+
+### 9.4. Publicar o projeto
+
+Confira as configurações.
+
+Clique em Deploy site ou Deploy.
+
+Aguarde o Netlify processar os arquivos.
+
+Após a conclusão, a plataforma disponibilizará um endereço público para acessar o portfólio.
+
+### 9.5. Atualizar o site publicado
+
+Caso sejam realizadas novas alterações no projeto:
+
+Envie as atualizações para o GitHub utilizando git add ., git commit e git push.
+
+Se o repositório estiver conectado ao Netlify, a plataforma identificará as alterações.
+
+O deploy será iniciado automaticamente.
+
+Após a conclusão, o site publicado estará atualizado.
+
+Observação: o endereço gerado pelo Netlify pode ser personalizado nas configurações do projeto, desde que o nome desejado esteja disponível.
+
+## 10. Repositórios e contato
 
 **GitHub:** https://github.com/Julia-Batagin
 
@@ -264,7 +326,7 @@ O projeto utiliza HTML e CSS, portanto não necessita de instalação de depend�
 
 **E-mail:** jubataginsou@gmail.com
 
-## 10. Considerações finais
+## 11. Considerações finais
 
 O desenvolvimento deste portfólio permitiu aplicar na prática os conhecimentos adquiridos durante as aulas de Linguagem de Marcação e Estilização.
 
