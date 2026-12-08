@@ -1,0 +1,55 @@
+.item-interesse {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    background-color: #fffdf8;
+    border: 1px solid #e6e0d5;
+    border-radius: 15px;
+    padding: 20px;
+    transition: 0.3s;
+}
+
+.item-interesse:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(54, 78, 99, 0.08);
+}
+
+.icone {
+    font-size: 25px;
+}
+
+.item-interesse h3 {
+    color: #364e63;
+    margin-bottom: 8px;
+    font-family: "Playfair", serif;
+}
+
+.item-interesse p {
+    color: #667887;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+header a.voltar {
+    display: inline-block;
+    color: #364e63;
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+    font-weight: bold;
+    text-decoration: none;
+    background: transparent;
+    padding: 0;
+    border: none;
+    border-radius: 0;
+    transition: color 0.3s;
+}
+
+header a.voltar:hover {
+    color: #5d8eae;
+    text-decoration: none;
+}
+
+header {
+    padding: 35px 0 20px;
+    border-bottom: 1px solid #e5ded1;
+}

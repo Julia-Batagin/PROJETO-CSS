@@ -1,0 +1,142 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #faf6ee;
+    color: #364e63;
+    font-family: "MinhaFonte", sans-serif;
+    padding: 0 7%;
+}
+
+header {
+    min-height: 85px;
+    display: flex;
+    align-items: center;
+    border-bottom: 1px solid rgba(54, 78, 99, 0.15);
+}
+
+.voltar {
+    color: #364e63;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.voltar:hover {
+    color: #5d8eae;
+    transform: translateX(-4px);
+}
+
+.apresentacao {
+    padding: 85px 0 65px;
+    max-width: 750px;
+}
+
+h1 {
+    font-family: "Playfair", serif;
+    font-size: clamp(42px, 7vw, 70px);
+    margin-bottom: 20px;
+}
+
+.apresentacao p {
+    font-size: 17px;
+    line-height: 1.8;
+    max-width: 620px;
+    color: #667887;
+}
+
+.documentarios {
+    padding: 35px 0 90px;
+}
+
+.titulo-secao {
+    margin-bottom: 35px;
+}
+
+.titulo-secao h2 {
+    font-family: "Playfair", serif;
+    font-size: 30px;
+}
+
+.lista-documentarios {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+}
+
+.card-documentario {
+    background-color: #fffdf8;
+    border: 1px solid #e6e0d5;
+    border-radius: 18px;
+    padding: 30px;
+    min-height: 260px;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card-documentario:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 25px rgba(54, 78, 99, 0.09);
+}
+
+.categoria {
+    display: inline-block;
+    font-size: 11px;
+    letter-spacing: 1.5px;
+    color: #5d8eae;
+    font-weight: bold;
+    margin-bottom: 18px;
+}
+
+.conteudo-card h3 {
+    font-family: "Playfair", serif;
+    font-size: 22px;
+    line-height: 1.4;
+    margin-bottom: 15px;
+}
+
+.conteudo-card p {
+    color: #71808b;
+    line-height: 1.7;
+    font-size: 14px;
+    margin-bottom: 22px;
+}
+
+.botao {
+    display: inline-block;
+    text-decoration: none;
+    color: white;
+    background: linear-gradient(110deg, #5d8eae, #7ba4bf);
+    padding: 11px 17px;
+    border-radius: 8px;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+.botao:hover {
+    transform: scale(1.04);
+    background: linear-gradient(110deg, #456f8b, #5d8eae);
+}
+
+footer {
+    border-top: 1px solid rgba(54, 78, 99, 0.15);
+    padding: 25px 0;
+    font-size: 13px;
+    color: #71808b;
+}
+
+@media (max-width: 700px) {
+    body {
+        padding: 0 5%;
+    }
+
+    .lista-documentarios {
+        grid-template-columns: 1fr;
+    }
+
+    .apresentacao {
+        padding: 60px 0 45px;
+    }
+}

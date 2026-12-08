@@ -1,0 +1,163 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #faf6ee;
+    color: #364e63;
+    font-family: "MinhaFonte", sans-serif;
+    padding: 0 7%;
+}
+
+header {
+    min-height: 85px;
+    display: flex;
+    align-items: center;
+    border-bottom: 1px solid rgba(54, 78, 99, 0.15);
+}
+
+.voltar {
+    color: #364e63;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.voltar:hover {
+    color: #5d8eae;
+    transform: translateX(-4px);
+}
+
+.apresentacao {
+    padding: 85px 0 65px;
+    max-width: 750px;
+}
+
+h1 {
+    font-family: "Playfair", serif;
+    font-size: clamp(42px, 7vw, 70px);
+    margin-bottom: 20px;
+}
+
+.apresentacao p {
+    font-size: 17px;
+    line-height: 1.8;
+    max-width: 620px;
+    color: #667887;
+}
+
+.musicas {
+    padding: 35px 0 90px;
+}
+
+.titulo-secao {
+    margin-bottom: 35px;
+}
+
+.titulo-secao h2 {
+    font-family: "Playfair", serif;
+    font-size: 30px;
+    margin-bottom: 12px;
+}
+
+.titulo-secao p {
+    color: #71808b;
+    font-size: 14px;
+}
+
+.lista-musicas {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+}
+
+.card-musica {
+    position: relative;
+    background-color: #fffdf8;
+    border: 1px solid #e6e0d5;
+    border-radius: 25px;
+    padding: 45px;
+    min-height: 180px;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card-musica:hover {
+    transform: translateY(-5px);
+}
+
+.numero {
+    position: absolute;
+    top: 25px;
+    right: 25px;
+    color: #a8bdca;
+    font-size: 25px;
+    font-family: "Playfair", serif;
+}
+
+.categoria {
+    display: inline-block;
+    font-size: 11px;
+    letter-spacing: 1.5px;
+    color: #5d8eae;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.card-musica h3 {
+    font-family: "Playfair", serif;
+    font-size: 23px;
+    margin-bottom: 10px;
+}
+
+.card-musica a {
+    display: inline-block;
+    color: #5d8eae;
+    font-family: "Playfair", serif;
+    font-size: 23px;
+    text-decoration: none;
+    border-bottom: 1px solid transparent;
+    transition: 0.3s;
+}
+
+.card-musica a:visited {
+    color: #5d8eae;
+}
+
+.card-musica a:hover {
+    color: #364e63;
+    border-bottom: 1px solid #5d8eae;
+    transform: translateX(4px);
+}
+
+.card-musica p {
+    color: #71808b;
+    font-size: 14px;
+}
+
+footer {
+    border-top: 1px solid rgba(54, 78, 99, 0.15);
+    padding: 25px 0;
+    font-size: 13px;
+    color: #71808b;
+}
+
+@media (max-width: 700px) {
+    body {
+        padding: 0 5%;
+    }
+
+    .lista-musicas {
+        grid-template-columns: 1fr;
+    }
+
+    .apresentacao {
+        padding: 60px 0 45px;
+    }
+
+    .card-musica {
+        padding: 30px;
+    }
+}

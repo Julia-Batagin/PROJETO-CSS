@@ -1,0 +1,133 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #faf6ee;
+    color: #364e63;
+    font-family: "MinhaFonte", Arial, sans-serif;
+    padding: 35px 8%;
+}
+
+
+.voltar {
+    color: #364e63;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.voltar:hover {
+    color: #5d8eae;
+    transform: translateX(-4px);
+}
+
+header {
+    padding: 35px 0 20px;
+    border-bottom: 1px solid #e5ded1;
+}
+
+
+.apresentacao {
+    max-width: 750px;
+    margin: 0 auto 65px;
+    text-align: center;
+}
+
+.apresentacao h1 {
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+.apresentacao p {
+    font-size: 17px;
+    line-height: 1.8;
+    color: #667887;
+}
+
+.titulo-secao {
+    margin-bottom: 30px;
+}
+
+.titulo-secao h2 {
+    font-size: 28px;
+    margin-bottom: 8px;
+}
+
+.titulo-secao p {
+    color: #667887;
+}
+
+.lista-autores {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+}
+
+.card-autor {
+    position: relative;
+    background-color: #fffdf8;
+    border: 1px solid #e5ded1;
+    border-radius: 15px;
+    padding: 30px;
+    min-height: 220px;
+    transition: 0.3s;
+}
+
+.card-autor:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(54, 78, 99, 0.10);
+}
+
+.numero {
+    position: absolute;
+    top: 18px;
+    right: 22px;
+    font-size: 24px;
+    color: #c6d3d9;
+    font-weight: bold;
+}
+
+.categoria {
+    display: inline-block;
+    color: #5d8eae;
+    font-size: 11px;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.card-autor h3 {
+    font-size: 23px;
+    margin-bottom: 12px;
+}
+
+.card-autor p {
+    color: #667887;
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+footer {
+    text-align: center;
+    margin-top: 65px;
+    padding-top: 25px;
+    border-top: 1px solid #e5ded1;
+    color: #87939a;
+}
+
+@media (max-width: 650px) {
+    body {
+        padding: 25px 6%;
+    }
+
+    .lista-autores {
+        grid-template-columns: 1fr;
+    }
+
+    .apresentacao h1 {
+        font-size: 34px;
+    }
+}
