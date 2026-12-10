@@ -1,5 +1,8 @@
 # Portfólio Pessoal — Julia Batagin 🍟
 
+Visite meu Pórtifolio Pessoal!:
+https://app.netlify.com/projects/projeto-css-html/overview
+
 ## 1. Apresentação do projeto
 
 Este projeto consiste no desenvolvimento de um portfólio pessoal, elaborado como atividade Final do modulo HTML/CSS.
