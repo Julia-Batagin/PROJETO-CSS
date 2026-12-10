@@ -1,7 +1,7 @@
 # Portfólio Pessoal — Julia Batagin 🍟
 
 Visite meu Pórtifolio Pessoal!: <br>
-https://app.netlify.com/projects/projeto-css-html/overview
+https://projeto-css-html.netlify.app/
 
 ## 1. Apresentação do projeto
 
